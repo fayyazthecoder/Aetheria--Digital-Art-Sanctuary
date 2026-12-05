@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aetheria Color Palette</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #101113;
+      color: #F4F1EA;
+      font-family: 'DM Sans', sans-serif;
+      padding: 40px 24px;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      color: #D4AF37;
+      font-size: 2.5rem;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: #d6d3d1;
+      margin-bottom: 40px;
+      font-size: 1rem;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      color: #F4F1EA;
+      font-size: 1.5rem;
+      margin: 40px 0 20px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #B49A64;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background-color: #18181B;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Empty color swatch div */
+    .swatch {
+      width: 100%;
+      height: 110px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* Checkerboard wrapper to make rgba transparency visible */
+    .checkerboard {
+      background-image: 
+        linear-gradient(45deg, #2a2a2e 25%, transparent 25%), 
+        linear-gradient(-45deg, #2a2a2e 25%, transparent 25%), 
+        linear-gradient(45deg, transparent 75%, #2a2a2e 75%), 
+        linear-gradient(-45deg, transparent 75%, #2a2a2e 75%);
+      background-size: 20px 20px;
+      background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+      background-color: #18181B;
+    }
+
+    .info {
+      padding: 14px;
+    }
+
+    .name {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: #F4F1EA;
+      margin-bottom: 4px;
+    }
+
+    .code {
+      font-family: monospace;
+      font-size: 0.85rem;
+      color: #D1B67C;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Color System</h1>
+    <p class="subtitle">Complete palette reference with empty background swatches.</p>
+
+    <!-- BACKGROUNDS -->
+    <h2>Background Colors</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="swatch" style="background-color: #101113;"></div>
+        <div class="info"><div class="name">Main obsidian background</div><div class="code">#101113</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #111315;"></div>
+        <div class="info"><div class="name">Hero background</div><div class="code">#111315</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #18181B;"></div>
+        <div class="info"><div class="name">Dark modal background</div><div class="code">#18181B</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #191A1B;"></div>
+        <div class="info"><div class="name">Dark quotation section</div><div class="code">#191A1B</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #0E0E12;"></div>
+        <div class="info"><div class="name">Alternative requested charcoal</div><div class="code">#0E0E12</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #F0EDE6;"></div>
+        <div class="info"><div class="name">Light gallery background</div><div class="code">#F0EDE6</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #E7E2D8;"></div>
+        <div class="info"><div class="name">Gallery-light background</div><div class="code">#E7E2D8</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #F4F1EA;"></div>
+        <div class="info"><div class="name">Cream header/light surface</div><div class="code">#F4F1EA</div></div>
+      </div>
+    </div>
+
+    <!-- TEXT & STONE COLORS -->
+    <h2>Text & Tailwind Stone Colors</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="swatch" style="background-color: #F4F1EA;"></div>
+        <div class="info"><div class="name">Main light text</div><div class="code">#F4F1EA</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #F8F9FA;"></div>
+        <div class="info"><div class="name">Alabaster white</div><div class="code">#F8F9FA</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #252421;"></div>
+        <div class="info"><div class="name">Main dark text</div><div class="code">#252421</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #d6d3d1;"></div>
+        <div class="info"><div class="name">Muted light text (stone-300)</div><div class="code">#d6d3d1</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #78716c;"></div>
+        <div class="info"><div class="name">Placeholder text (stone-500)</div><div class="code">#78716c</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #57534e;"></div>
+        <div class="info"><div class="name">Muted dark text (stone-600)</div><div class="code">#57534e</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #44403c;"></div>
+        <div class="info"><div class="name">Tailwind stone-700</div><div class="code">#44403c</div></div>
+      </div>
+    </div>
+
+    <!-- GOLD COLORS -->
+    <h2>Gold Colors</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="swatch" style="background-color: #D4AF37;"></div>
+        <div class="info"><div class="name">Main champagne gold</div><div class="code">#D4AF37</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #C6AA72;"></div>
+        <div class="info"><div class="name">Button gold</div><div class="code">#C6AA72</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #D1B67C;"></div>
+        <div class="info"><div class="name">Light gold text</div><div class="code">#D1B67C</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #D2B77E;"></div>
+        <div class="info"><div class="name">Detail gold</div><div class="code">#D2B77E</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #B49A64;"></div>
+        <div class="info"><div class="name">Border gold</div><div class="code">#B49A64</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #B69A61;"></div>
+        <div class="info"><div class="name">Secondary gold</div><div class="code">#B69A61</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #B09661;"></div>
+        <div class="info"><div class="name">Muted gold</div><div class="code">#B09661</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #B79D67;"></div>
+        <div class="info"><div class="name">Frame gold</div><div class="code">#B79D67</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #926326;"></div>
+        <div class="info"><div class="name">Dark gold text</div><div class="code">#926326</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #8A6A31;"></div>
+        <div class="info"><div class="name">Deep gold</div><div class="code">#8A6A31</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #705527;"></div>
+        <div class="info"><div class="name">Darker gold text</div><div class="code">#705527</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #786039;"></div>
+        <div class="info"><div class="name">Warm brown gold</div><div class="code">#786039</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #DDC592;"></div>
+        <div class="info"><div class="name">Bright hover gold</div><div class="code">#DDC592</div></div>
+      </div>
+    </div>
+
+    <!-- FRAME COLORS -->
+    <h2>Frame Colors</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="swatch" style="background-color: #3F3527;"></div>
+        <div class="info"><div class="name">Outer dark wood</div><div class="code">#3F3527</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #F7F4EC;"></div>
+        <div class="info"><div class="name">Inner cream matting</div><div class="code">#F7F4EC</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #DED9CE;"></div>
+        <div class="info"><div class="name">Frame backing</div><div class="code">#DED9CE</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #222019;"></div>
+        <div class="info"><div class="name">Hero frame</div><div class="code">#222019</div></div>
+      </div>
+      <div class="card">
+        <div class="swatch" style="background-color: #B6AB95;"></div>
