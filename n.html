@@ -1,27 +1,424 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <!-- <meta charset="UTF-8" /> -->
-    <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0" /> -->
-    <!-- <title>Home Page</title> -->
-    <link rel="stylesheet" href="index.css">
-    <style>
-      body{
-        background-color: black;
-      }
-      img{
-        width: 200px;
-        height: 200px;
-        padding: 1rem;
-        background-color: white;
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Page | Aetheria</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="pages.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-      }
-    </style>
+    <!-- Load DM Sans & Playfair Display -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
   </head>
   <body>
-    <img src="aetheria-solar-tide.png" alt="" />
+    <header id="top">
+      <nav>
+        <ul>
+          <li>
+            <a href="index.html">
+              <div class="logo">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  width="2rem"
+                  height="2rem"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                >
+                  <path
+                    d="M4 20h16M6 20V9m4 11V9m4 11V9m4 11V9M3 7l9-5 9 5H3Z"
+                  />
+                </svg>
+              </div>
+              <div class="logo-text">
+                <p id="logo-first">AETHERIA</p>
+                <p>DIGITAL & MODERN ART GALLERY</p>
+              </div></a
+            >
+          </li>
+          <div class="center-uls">
+            <li><a href="index.html" class="active-link">The Lobby</a></li>
+            <li><a href="surrealism.html">Wing I: Surrealism</a></li>
+            <li><a href="neoclassical.html">Wing II: Neo-Classical</a></li>
+            <li><a href="guestbook.html">Guestbook</a></li>
+          </div>
+          <li>
+            <button
+              class="dark-mode"
+              id="theme-toggle"
+              type="button"
+              aria-pressed="false"
+            >
+              <svg
+                width="1.2rem"
+                height="1.2rem"
+                viewBox="0 0 24 24"
+                fill="none"
+                color="#D4AF37"
+                stroke="currentColor"
+                stroke-width="1.4"
+              >
+                <circle cx="12" cy="12" r="4" />
+                <path
+                  d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"
+                />
+              </svg>
+              <span>Gallery Lights:</span>
+              <span id="theme-label">OFF</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </header>
 
-    <footer></footer>
+    <main>
+      <div
+        class="submitted-report-outter"
+        role="status"
+        aria-live="polite"
+        aria-hidden="true"
+      >
+        <div class="submitted-report">
+          <div class="submitted-report-text">
+            <p id="message-text">Response Submitted Successfully!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-1">
+        <div class="section-1-inner">
+          <div class="section-1-inner-1">
+            <div class="catch-line">
+              <hr />
+              <p>A MUSEUM WITHOUT BOUNDARIES</p>
+            </div>
+            <h1>Where Code Meets <span>Canvas</span></h1>
+            <p>
+              Step into a world beyond the physical. An immersive collection of
+              digital visions, modern masterpieces, and the beautiful
+              unexpected.
+            </p>
+            <a class="button-link" href="#wings">
+              <button type="button">
+                <p id="e">ENTER THE EXHIBITION</p>
+                <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.4"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6" />
+              </svg>
+              </button>
+            </a>
+            <div class="status">
+              <p>. Always open / Everywhere in the world</p>
+            </div>
+          </div>
+          <div class="section-1-inner-2">
+            <div class="img">
+              <div class="white-mask">
+                <img id="img" src="aetheria-solar-tide.png" alt="" />
+              </div>
+            </div>
+            <div class="img-details">
+              <div class="img-details-1">
+                <p style="font-family: 'Playfair Display', serif">
+                  <i>The Solar Tide</i>
+                </p>
+                <p>Elias Voss, 2026 · Digital composition</p>
+              </div>
+              <div class="img-details-2">
+                <p>ON VIEW</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-1-footer">
+          <div class="footer-text-1">
+            <p>Art is not a place. It is a perspective.</p>
+          </div>
+          <div class="footer-text-2">
+            <p>Scroll to discover ↓</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-2" id="wings">
+        <div class="section-2-text">
+          <div class="section-2-text-1">
+            <p>THREE WORLDS. ENDLESS DISCOVERY.</p>
+            <p>The Exhibition Wings</p>
+          </div>
+          <div class="section-2-text-2">
+            <p>CURATED TO MOVE YOU.</p>
+          </div>
+        </div>
+        <div class="section-2-img">
+          <div class="card">
+            <div class="card-img">
+              <img src="aetheria-solar-tide.png" alt="" />
+            </div>
+            <div class="card-text">
+              <p>Cyber-Surrealism</p>
+              <p>Dreams beyond the digital frontier.</p>
+              <div class="card-text-footer">
+                <a href="surrealism.html">
+                  <p>EXPLORE WING</p>
+                  <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.4"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6" />
+              </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1600&q=90" alt="" />
+            </div>
+            <div class="card-text">
+              <p>Architectural Geometry</p>
+              <p>Where space becomes sculpture.</p>
+              <div class="card-text-footer">
+                <a href="neoclassical.html">
+                  <p>EXPLORE WING</p>
+                  <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.4"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6" />
+              </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-img">
+              <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=1600&q=90" alt="" />
+            </div>
+            <div class="card-text">
+              <p>Light & Shadow</p>
+              <p>The poetry of what remains unseen.</p>
+              <div class="card-text-footer">
+                <a href="#">
+                  <p>EXPLORE WING</p>
+                  <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.4"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6" />
+              </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-3 section-2">
+        <div class="section-2-text">
+          <div class="section-2-text-1">
+            <p>A DIALOGUE BETWEEN IMAGINATION & FORM</p>
+            <p>The Curator’s Selections</p>
+          </div>
+          <div class="section-2-text-2">
+            <p>All works 2024–2025.</p>
+          </div>
+        </div>
+
+        <div class="section-2-img section-3-img">
+          <div class="card section-3-card">
+            <div class="section-3-card-1">
+              <div class="card-img-outer-outer">
+                <div class="card-img-outer">
+                  <div class="card-img">
+                    <img src="aetheria-solar-tide.png" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="section-3-card-2">
+              <div class="card-text">
+                <p>The Solar Tide</p>
+                <p>Elias Voss · 2025</p>
+                <p>Digital surrealism</p>
+              </div>
+            </div>
+          </div>
+          <div class="card section-3-card">
+            <div class="section-3-card-1">
+              <div class="card-img-outer-outer">
+                <div class="card-img-outer">
+                  <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="section-3-card-2">
+              <div class="card-text">
+                <p>Architecture of Silence</p>
+                <p>Sofia Laurent · 2024</p>
+                <p>Architectural study</p>
+              </div>
+            </div>
+          </div>
+          <div class="card section-3-card">
+            <div class="section-3-card-1">
+              <div class="card-img-outer-outer">
+                <div class="card-img-outer">
+                  <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=85" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="section-3-card-2">
+              <div class="card-text">
+                <p>A Study in Becoming</p>
+                <p>Mikael Anders · 2025</p>
+                <p>Light & material</p>
+              </div>
+            </div>
+          </div>
+          <div class="card section-3-card">
+            <div class="section-3-card-1">
+              <div class="card-img-outer-outer">
+                <div class="card-img-outer">
+                  <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=85" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="section-3-card-2">
+              <div class="card-text">
+                <p>Beyond the Known</p>
+                <p>Elias Voss · 2024</p>
+                <p>Digital landscape</p>
+              </div>
+            </div>
+          </div>
+          <div class="card section-3-card">
+            <div class="section-3-card-1">
+              <div class="card-img-outer-outer">
+                <div class="card-img-outer">
+                  <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1000&q=85" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="section-3-card-2">
+              <div class="card-text">
+                <p>The Quiet Monument</p>
+                <p>Sofia Laurent · 2025</p>
+                <p>Geometric composition</p>
+              </div>
+            </div>
+          </div>
+          <div class="card section-3-card">
+            <div class="section-3-card-1">
+              <div class="card-img-outer-outer">
+                <div class="card-img-outer">
+                  <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1000&q=85" alt="" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="section-3-card-2">
+              <div class="card-text">
+                <p>Fragments of Light</p>
+                <p>Isabel Ren · 2024</p>
+                <p>Photographic study</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="section-4">
+        <h1>
+          “Art is the closest we come to understanding what it means to be
+          <span style="color: #b49a64">human.</span>”
+        </h1>
+
+        <p>THE AETHERIA PHILOSOPHY</p>
+      </div>
+      <div class="section-5" id="guestbook">
+        <div class="section-5-1">
+          <div class="section-5-1-1">
+            <p>YOUR PRESENCE IS PART OF THE ART</p>
+            <h1>
+              A moment here. <br />
+              <span style="color: #b49a64">An impression forever.</span>
+            </h1>
+            <p style="margin-bottom: 2rem">
+              No velvet ropes. No closing hours. Just you and a new way of
+              seeing. Thank you for wandering with us.
+            </p>
+          </div>
+          <div class="section-5-1-2">
+            <div class="section-5-1-2-1">
+              <p>Visiting hours</p>
+              <p>Always open, always free. 24 hours · 365 days</p>
+            </div>
+            <div class="section-5-1-2-2">
+              <p>Curated by</p>
+              <p>The Aetheria Collective. Independent minds. Shared vision.</p>
+            </div>
+          </div>
+        </div>
+        <div class="section-5-2">
+          <form action="">
+            <h1>Sign the Visitor Guestbook</h1>
+            <label for="name">YOUR NAME:</label>
+            <input id="name" type="text" placeholder="How shall we remember you?" />
+            <label for="reflection">YOUR REFLECTION:</label>
+            <textarea
+              name=""
+              id="reflection"
+              placeholder="What moved you today?"
+            ></textarea>
+            <p>A personal keepsake, saved in this browser.</p>
+            <button id="Submit_Button">
+              <p id="e">LEAVE YOUR MARK</p>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.4"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6" />
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+
+    </main>
+    <footer>
+      <p>AETHERIA</p>
+      <p>© 2026 Aetheria. Beyond the ordinary.</p>
+      <p>
+        <a href="#top" style="text-decoration: none; color: #b49a64"
+          >Back to the top ↑</a
+        >
+      </p>
+    </footer>
+
     <script src="index.js"></script>
   </body>
 </html>
