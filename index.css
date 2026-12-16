@@ -1,0 +1,1094 @@
+/* ---------- ALL PAGES: reset, body text and headings ---------- */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'DM Sans', sans-serif;
+    color: white;
+    
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* ---------- ALL PAGES: <header> and <nav> (logo, menu links, Gallery Lights button) ---------- */
+header{
+    /* height: 2rem; */
+    /* align-items: center; */
+    border-bottom:2px solid rgb(73, 73, 73);
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    background-color: #101113;
+    /* height: 4rem; */
+    align-items: center;
+    font-size: 0.7rem;
+}
+
+ul{
+    display: flex;
+    flex-direction: row;
+    /* justify-content: space-around; */
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 0px;
+    gap: 9rem;
+}
+
+/* the middle menu links: The Lobby, Wing I, Wing II, Guestbook */
+.center-uls{
+     display: flex;
+    flex-direction: row;
+    /* justify-content: space-around; */
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 0px;
+    gap: 3rem;
+}
+
+
+ul li{
+    list-style: none;
+}
+
+nav ul li a:first-child{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* the logo box and the AETHERIA name */
+.logo{
+    color:#B49A64;
+    padding: 5px;
+    border:1px solid #B49A64;
+    /* border:1px solid #D4AF37; */
+
+}
+
+.logo svg{
+    display: block;
+}
+
+#logo-first{
+    font-family: emoji;
+    letter-spacing: 0.15em;
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;  
+}
+
+/* the "Gallery Lights" button on the right of the menu */
+.dark-mode{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 0.2rem 1rem;
+    border:0.5px solid #B49A64;
+    border-radius: 2rem;
+}
+main{
+    /* background-color: #18181B; */
+    /* margin: 5rem; */
+
+}
+
+/* ---------- HOME + WING PAGES: HERO (<div class="section-1">) ---------- */
+/* left text + right framed picture */
+.section-1-inner{
+    /* margin: 5rem; */
+    background-color: #18181B;
+
+    padding: 5rem;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 5rem;
+
+}
+
+/* the bar under the hero: "Art is not a place..." and "Scroll to discover" */
+.section-1-footer {
+    padding: 1rem;
+    border: none;
+    border-top:2px solid rgb(73, 73, 73);
+    border-bottom:2px solid rgb(73, 73, 73);
+    background-color: #18181B;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* small gold line + small title above the big heading */
+.catch-line{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+
+    color: #B49A64;
+}
+
+.catch-line hr{
+    width: 2.5rem;
+    border: none;
+    border-top:2px solid #B49A64 ;
+    
+}
+
+.section-1-footer hr{
+    /* width: ; */
+    border: none;
+    border-top:2px solid #B49A64 ;
+}
+
+
+/* hero left side: paragraph, big heading, gold word, button */
+.section-1-inner-1 p:nth-child(3){
+    color: #ffffff;
+}
+
+.section-1-inner-1 h1{
+    color: white;
+    /* font-family: emoji; */
+    font-size: 5rem;
+    line-height: 5rem;
+    padding: 2rem 0rem;
+
+}
+
+.section-1-inner-1 span{
+    color: #D4AF37;
+
+    font-style: italic;
+}
+
+
+
+
+/* hero right side: framed picture and its details */
+.section-1-inner-2{
+display: flex;
+flex-direction: column;
+}
+
+.img{
+    border:0.5px solid #B49A64;
+    background-color:#b49a6424;
+    padding: 0.5rem;
+    display: block;
+    box-shadow:  0px 16px 1000px 50px #B49A64;;
+}
+
+.section-1-inner-2 img{
+    width: 30rem;
+    height: 20rem;
+    margin: 0px;
+    padding: 0px;
+    display: block;
+}
+
+.white-mask{
+    background-color: white;
+    padding: 0.5rem;
+    /* margin: 0; */
+}
+
+.img-details{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    margin-top: 0.5rem;
+}
+.section-1-inner-1 button{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.2rem;
+    background-color:#C6AA72;
+    color: black;
+    border: none;
+    padding: 0.5rem;
+    margin: 1rem 0;
+}
+
+.section-1-inner-1 svg{
+    width: 1.2rem;
+    height: 1.2rem;
+
+}
+
+/* text inside the gold buttons (hero button, Leave your mark / Add artwork) */
+#e{
+    color: black;
+    
+}
+
+.img-details-2{
+    border: 2px solid rgb(73, 73, 73);
+    padding: 0.5rem;
+}
+
+/* ---------- HOME: EXHIBITION WINGS (<div class="section-2">) ----------
+   also used as the dark page title area on the Guestbook page */
+.section-2{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 5rem;
+    background-color: #18181B;
+}
+
+.section-2-text{
+    display: flex;
+    justify-content: space-between;
+    /* align-items: baseline; */
+    align-items: flex-end;
+}
+
+.section-2-text-1 p:first-child{
+    /* font-size: 1rem; */
+    color: #D4AF37;
+}
+
+.section-2-text-1 p:nth-child(2){
+    font-size: 2.5rem;
+    font-family: 'Playfair Display', serif;
+
+}
+.section-2-img{
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+flex-wrap: wrap;
+justify-content: space-between;
+}
+/* ---------- HOME: the three wing cards (<div class="card">) ---------- */
+.card{
+    display: flex;
+    flex-direction: column;
+    padding:1rem;
+    background-color: #191A1B;
+    border:2px solid rgb(73, 73, 73);
+    /* display: block; */
+    max-width: 350px;
+    /* max-height: 400px; */
+
+    gap: 2rem;    
+
+}
+
+.card-img{
+    width: 100%;
+    display: block;
+    /* height: auto; */
+
+    /* max-width: 350px; */
+}
+.card-img img{
+    /* width: 25rem; */
+    height: 15rem;
+    width: 100%;
+    /* height: auto; */
+    /* max-height: 200px; */
+
+    object-fit: cover;
+    display: block;
+
+}
+
+.card-text{
+    display: flex;
+    flex-direction: column;
+    /* padding: 1rem 0; */
+    gap: 1rem;
+}
+
+.card-text-footer{
+    border-top: 1px solid #B49A64;
+    display: flex;
+    flex-direction: row;
+    padding: 1.2rem 0 0 0;
+    align-items: center;
+    justify-content: space-between;
+    color: #B49A64;
+
+}
+.card-text-footer svg{
+    width: 1.5rem;
+    height: 1.5rem;
+    color: #B49A64;
+
+}
+
+
+/* ---------- HOME: CURATOR'S SELECTIONS (<div class="section-3 section-2">) ----------
+   also used for "Inside Wing I" and "Inside Wing II" on the wing pages */
+.section-3{
+    background-color: #F0EDE6;
+    color: black;
+}
+
+.section-3-card{
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    background-color: #191A1B;
+    /* border:2px solid rgb(73, 73, 73);     */
+    /* display: block; */
+    max-width: 350px;
+    /* height: 400px; */
+    /* max-height: 400px; */
+
+    gap: 2rem;    
+    /* background-color: #DED9CE; */
+
+
+    border: none;
+    background: none;
+}
+
+.section-3-card-2{
+    background: none;
+
+}
+
+.section-3-card .card-img img{
+    height: 250px;
+}
+.section-3-img{
+    justify-content: normal;
+}
+
+.section-3 .section-2-text-1 p:first-child{
+    /* font-size: 1rem; */
+    color: #343435;
+}
+.section-3 .section-2-text-1 p:nth-child(2){
+    /* font-size: 1rem; */
+    color: #000000;
+}
+
+.section-2-text-1 p:nth-child(2){
+    font-size: 2.5rem;
+    font-family: 'Playfair Display', serif;
+
+}
+/* the framed artwork: cream mat, dark frame, grey wall */
+.section-3 .card-img{
+    background-color: #F7F4EC;
+    padding: 0.8rem;
+
+}
+
+.card-img-outer{
+    background-color: #3F3527;
+    padding: 0.4rem;
+}
+
+.card-img-outer-outer{
+    /* background-color: #DED9CE; */
+    background-color: #DED9CE;
+
+    padding: 1.6rem;
+
+}
+
+
+/* the text under each framed artwork (title, artist, style) */
+.section-3 .card-text{
+    color: black;
+    border: none;
+    border-left: 0.2rem solid #C6AA72;
+    padding-left: 1rem;
+    /* padding-bottom: 2rem;
+     */
+    gap: 0.5rem;
+}
+
+.section-3 .card-text p:first-child{
+    font-size: 1.5rem;
+    font-family: 'Playfair Display', serif;;
+}
+
+.section-3 .card-text p:nth-child(2),
+.section-3 .card-text p:nth-child(3){
+    color: gray;
+}
+
+/* ---------- HOME: THE QUOTE (<div class="section-4">) ---------- */
+.section-4{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 3rem 15rem;
+    /* align-items: center; */
+    background-color: #191A1B;
+    font-size: 1rem;
+    border-bottom:2px solid rgb(73, 73, 73);
+    text-align: center;
+    
+}
+
+.section-4 h1{
+    font-size: 2.5rem;
+    /* display: block; */
+    /* width: 100%; */
+    font-style: italic;
+  font-weight: 400;
+  margin-bottom: 2rem;
+
+}
+
+/* ---------- HOME + GUESTBOOK PAGE: GUESTBOOK AREA (<div class="section-5">) ---------- */
+.section-5{
+    background-color: #191A1B;
+    border-bottom:2px solid rgb(73, 73, 73);
+    display: flex;
+    padding: 5rem;
+    gap: 10rem;
+
+
+}
+
+
+/* left side: text, visiting hours (home) / visitor artworks (guestbook page) */
+.section-5-1{
+    display: flex;
+    flex-direction: column;
+    width: 35rem;
+}
+
+.section-5-1-2{
+    display: flex;
+    border: none;
+    gap: 2rem;
+    border-top:2px solid rgb(73, 73, 73);
+    line-height: 1.5rem;
+
+}
+
+.section-5-1-1 p:first-child{
+    color: #B49A64;    
+}
+
+.section-5-1-1 h1{
+  font-style: italic;
+  font-weight: 400;
+  margin: 2rem 0;
+}
+
+.section-5-1-2-1 p:first-child,
+.section-5-1-2-2 p:first-child{
+        color: #B49A64;   
+        padding: 1rem 0; 
+
+}
+
+/* right side: the form (name, reflection / artwork) and its gold button */
+.section-5-2 form{
+    display: flex;
+    flex-direction: column;
+    /* padding: 1rem; */
+    gap: 1rem;
+}
+
+.section-5-2 form textarea,
+.section-5-2 form input{
+    padding: 1rem;
+  color: white;
+
+    background-color: transparent;
+    border: none;
+    /* gap: 2rem; */
+    border:1px solid rgb(73, 73, 73);
+    
+}
+
+.section-5-2 form button{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.2rem;
+    background-color:#C6AA72;
+    color: black;
+    border: none;
+    padding: 0.6rem;
+    margin: 1rem 0;
+    width: 11rem;
+}
+
+.section-5-2 form button svg{
+    width: 1.2rem;
+    height: 1.2rem;
+
+}
+/* ---------- ALL PAGES: <footer> ---------- */
+footer{
+    background-color: #191A1B;
+    display: flex;
+    padding: 2rem;
+    justify-content: space-between;
+
+}
+
+
+/* =====================================================================
+   PART 2 - YOUR pages.css (wing pages and guestbook page)
+   ===================================================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* body {
+  overflow-x: hidden;
+} */
+
+/* ---------- ALL PAGES: menu link of the page you are on ---------- */
+.active-link {
+  color: #b49a64;
+  border-bottom: 1px solid #b49a64;
+  padding-bottom: 5px;
+}
+
+/* ---------- HOME + WING PAGES: hero button and "Explore wing" links ---------- */
+.button-link {
+  text-decoration: none;
+}
+
+.button-link:hover {
+  transform: none;
+  text-decoration: none;
+}
+
+.card-text-footer a {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  color: #b49a64;
+  text-decoration: none;
+}
+
+.card-text-footer a:hover {
+  transform: none;
+  text-decoration: none;
+}
+
+/* ---------- WING PAGES: "Inside Wing" section - year words and likes ---------- */
+.year-links {
+  display: flex;
+  flex-direction: row;
+  gap: 1.5rem;
+}
+
+.year-links p {
+  color: #343435;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+}
+
+.year-links .selected {
+  color: #000000;
+  border-bottom: 1px solid #b49a64;
+  padding-bottom: 5px;
+}
+
+.title-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.likes {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.4rem;
+  color: #343435;
+  font-size: 0.8rem;
+}
+
+.likes svg {
+  width: 1.3rem;
+  height: 1.3rem;
+}
+
+/* ---------- GUESTBOOK PAGE: title area at the top (<div class="section-2 guest-top">) ---------- */
+.guest-top .section-2-text-1 p:nth-child(2) {
+  font-size: 3.5rem;
+}
+
+.lead-text {
+  margin-top: 1rem;
+  line-height: 1.8rem;
+}
+
+/* ---------- GUESTBOOK PAGE: visitor artwork cards (<div class="art-list">) ---------- */
+.art-list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.art-card {
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  padding: 1rem;
+  border: 1px solid rgb(73, 73, 73);
+  overflow-wrap: break-word;
+}
+
+.art-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  border: 1px solid #b49a64;
+}
+
+.art-name {
+  color: #b49a64;
+}
+
+.art-description {
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+}
+/* the Delete button on every artwork card */
+.delete-button {
+  background-color: #C6AA72;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  align-self: flex-start;
+}
+/* GUESTBOOK PAGE: red message under the form when something is missing */
+.error-text {
+  color: #e08a7a;
+}
+
+/* text typed in the form must be visible on the dark background */
+.section-5-2 form input,
+.section-5-2 form textarea {
+  color: white;
+}
+
+/* ---------- LIGHT MODE for the new parts (works with the Gallery Lights button) ---------- */
+body.light-mode .art-card {
+  border-color: #d7d1c5;
+}
+
+body.light-mode .active-link {
+  color: #8a6f2f;
+  border-bottom-color: #8a6f2f;
+}
+
+/* ---------- SMALL SCREENS for the new parts ---------- */
+@media (max-width: 900px) {
+  .guest-top .section-2-text-1 p:nth-child(2) {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .art-card {
+    width: 100%;
+  }
+
+  .year-links {
+    gap: 1rem;
+  }
+}
+
+
+/* =====================================================================
+   PART 3 - RULES THAT WERE MISSING FROM YOUR CURRENT index.css
+   (nothing above is changed; these are only added at the end)
+   ===================================================================== */
+
+/* ---------- ALL PAGES: page background (so light mode can change it) ---------- */
+body{
+    background-color: #18181B;
+}
+
+/* img{
+    max-width: 100%;
+} */
+
+/* ---------- ALL PAGES: Gallery Lights button look ---------- */
+.dark-mode{
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+/* ---------- ALL PAGES: the message that appears and goes away (HTML: .submitted-report-outter)
+   script.js adds the classes is-visible / is-hiding ---------- */
+.submitted-report-outter{
+    display: none;
+    position: fixed;
+    top: 1rem;
+    left: 50%;
+    z-index: 9999;
+    width: max-content;
+    max-width: calc(100vw - 2rem);
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.submitted-report-outter.is-visible{
+    display: block;
+}
+
+.submitted-report-outter.is-visible .submitted-report{
+    animation: submitted-report-enter 300ms ease-out both;
+}
+
+.submitted-report-outter.is-hiding .submitted-report{
+    animation: submitted-report-exit 300ms ease-in both;
+}
+
+.submitted-report{
+    background-color: #333336;
+    color: white;
+    border-radius: 1rem;
+    box-shadow: 0 0.75rem 2rem rgb(0 0 0 / 25%);
+}
+
+.submitted-report-text{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-style: italic;
+    text-align: center;
+}
+
+@keyframes submitted-report-enter{
+    from{
+        opacity: 0;
+        transform: translateY(-0.75rem);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes submitted-report-exit{
+    to{
+        opacity: 0;
+        transform: translateY(-0.5rem);
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    .submitted-report-outter.is-visible .submitted-report,
+    .submitted-report-outter.is-hiding .submitted-report{
+        animation-duration: 1ms;
+    }
+}
+
+/* ---------- ALL PAGES: LIGHT THEME (script.js adds the class "light-mode" to <body>) ---------- */
+body.light-mode{
+    background-color: #f7f4ec;
+    color: #292722;
+}
+
+/* header, menu and Gallery Lights button */
+body.light-mode header{
+    border-bottom-color: #d7d1c5;
+}
+
+body.light-mode nav,
+body.light-mode .section-1-inner,
+body.light-mode .section-1-footer,
+body.light-mode .section-2,
+body.light-mode .section-4,
+body.light-mode .section-5,
+body.light-mode footer,
+body.light-mode .card{
+    background-color: #f7f4ec;
+    color: #292722;
+}
+
+body.light-mode nav ul li a,
+body.light-mode .section-1-inner-1 p:nth-child(3),
+body.light-mode .section-1-inner-1 h1,
+body.light-mode .img-details,
+body.light-mode .section-4{
+    color: #292722;
+}
+
+body.light-mode .dark-mode{
+    background-color: #fffdf8;
+}
+
+body.light-mode .section-1-footer,
+body.light-mode .img-details-2,
+body.light-mode .card{
+    border-color: #d7d1c5;
+}
+
+/* guestbook form */
+body.light-mode .section-5-2 form input,
+body.light-mode .section-5-2 form textarea{
+    color: #292722;
+    border-color: #c8c0b1;
+}
+
+body.light-mode .section-5-2 form input::placeholder,
+body.light-mode .section-5-2 form textarea::placeholder{
+    color: #706b62;
+}
+
+/* the message popup */
+body.light-mode .submitted-report{
+    background-color: #fffdf8;
+    color: #292722;
+    border: 1px solid #d7d1c5;
+}
+
+/* ---------- SMALL SCREENS (phones and tablets) - nothing changes on a big screen ---------- */
+
+/* nav: let the menu wrap */
+@media (max-width: 1100px){
+    nav > ul{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .center-uls{
+        flex-wrap: wrap;
+        gap: 1rem 2rem;
+    }
+}
+
+@media (max-width: 900px){
+    /* hero (section-1): stack the text and the picture */
+    .section-1-inner{
+        flex-direction: column;
+        padding: 3rem 2rem;
+        gap: 3rem;
+    }
+
+    .section-1-inner-2 img{
+        width: 100%;
+        height: auto;
+    }
+
+    .section-1-inner-1 h1{
+        font-size: 3.5rem;
+        line-height: 4rem;
+    }
+
+    /* wings and curator's selections: smaller side space, cards fill the width */
+    .section-2{
+        padding: 3rem 2rem;
+    }
+
+    .card,
+    .section-3-card{
+        max-width: 100%;
+        width: 100%;
+    }
+
+    /* quote */
+    .section-4{
+        padding: 3rem 2rem;
+    }
+
+    /* guestbook area: form goes under the text */
+    .section-5{
+        flex-direction: column;
+        padding: 3rem 2rem;
+        gap: 3rem;
+    }
+
+    .section-5-1{
+        width: 100%;
+    }
+}
+
+@media (max-width: 640px){
+    .section-1-inner{
+        padding: 2rem 1.25rem;
+    }
+
+    .section-1-inner-1 h1{
+        font-size: 2.5rem;
+        line-height: 3rem;
+    }
+
+    .section-1-footer{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    .section-2{
+        padding: 2rem 1.25rem;
+    }
+
+    .section-2-text{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .section-4{
+        padding: 2rem 1.25rem;
+    }
+
+    .section-4 h1{
+        font-size: 1.6rem;
+    }
+
+    .section-5{
+        padding: 2rem 1.25rem;
+    }
+
+    .section-5-1-2{
+        flex-direction: column;
+        gap: 0;
+    }
+
+    footer{
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
+/* 
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body { background: #121211; color: white; font-family: Arial, sans-serif; }
+
+.guestbook {
+  display: flex;
+  gap: 80px;
+  background: #121211;
+  padding: 70px 70px 90px 70px;
+}
+
+.guest-left { width: 42%; }
+.guest-left .top-text {
+  color: #c9a45c;
+  font-size: 13px;
+  letter-spacing: 2.5px;
+}
+.guest-left h2 {
+  font-family: Georgia, serif;
+  font-size: 54px;
+  line-height: 1.15;
+  margin: 22px 0 25px 0;
+  font-weight: normal;
+}
+.guest-left h2 span {
+  color: #c9a45c;
+  font-style: italic;
+  font-family: Georgia, serif;
+}
+.guest-left .desc {
+  color: #e8e8e8;
+  line-height: 1.7;
+  font-size: 15.5px;
+  max-width: 380px;
+}
+
+.info {
+  display: flex;
+  gap: 60px;
+  margin-top: 55px;
+  padding-top: 35px;
+  border-top: 1px solid #2e2e2c;
+}
+.info .label {
+  color: #c9a45c;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+.info p { font-size: 14.5px; line-height: 1.7; color: #f0f0f0; }
+
+.guest-right { width: 58%; }
+.guest-right h3 {
+  font-family: Georgia, serif;
+  font-size: 27px;
+  font-weight: normal;
+  margin-bottom: 28px;
+}
+.guest-right .row { display: flex; gap: 22px; }
+.guest-right .row > div { width: 50%; }
+.guest-right label {
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.guest-right input, .guest-right select, .guest-right textarea {
+  width: 100%;
+  background: transparent;
+  border: 1px solid #3d3d3b;
+  color: white;
+  padding: 14px 12px;
+  margin: 12px 0 28px 0;
+  font-size: 14px;
+  outline: none;
+  border-radius: 0;
+}
+.guest-right textarea { height: 105px; }
+.guest-right .note {
+  font-size: 13.5px;
+  color: #fff;
+  line-height: 1.6;
+  max-width: 240px;
+  margin-bottom: 20px;
+}
+.guest-right button {
+  background: #d3b67e;
+  color: #111;
+  border: none;
+  padding: 14px 22px;
+  font-size: 12.5px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+}
+
+.bottom-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0b0b0a;
+  border-top: 1px solid #2e2e2c;
+  color: white;
+  padding: 28px 70px;
+}
+.bottom-bar .logo { font-family: Georgia, serif; letter-spacing: 3px; font-size: 19px; }
+.bottom-bar p:last-child { font-size: 12px; letter-spacing: 1.5px; } */
